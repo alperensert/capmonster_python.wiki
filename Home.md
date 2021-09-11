@@ -2,7 +2,7 @@
 
 [Capmonster.cloud](https://capmonster.cloud) package for Python 3.x
 
-If you have any problem with usage, [read the documentation](#), [create an issue](https://github.com/alperensert/testing/issues/new) or [join the community](https://discord.gg/33HwSqb5su)
+If you have any problem with usage, [read the documentation](#) or [create an issue](https://github.com/alperensert/testing/issues/new)
 
 ### Contents:
 - [[Usage|1.-Usage]]
